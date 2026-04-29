@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Quiet Web</h1>
+      <p class="subtitle">Text-first browsing</p>
+    </header>
+
+    <div class="row master">
+      <span class="label">Block media</span>
+      <button id="enabled-toggle" class="toggle" aria-label="Master toggle"></button>
+    </div>
+
+    <div class="block-types" id="block-types">
+      <div class="row sub">
+        <span class="sub-label">Images</span>
+        <button class="toggle small" data-key="images" aria-label="Toggle images"></button>
+      </div>
+      <div class="row sub">
+        <span class="sub-label">Video</span>
+        <button class="toggle small" data-key="video" aria-label="Toggle video"></button>
+      </div>
+      <div class="row sub">
+        <span class="sub-label">Standalone audio</span>
+        <button class="toggle small" data-key="audio" aria-label="Toggle audio"></button>
+      </div>
+      <div class="row sub">
+        <span class="sub-label">Embeds <span class="hint">YouTube, Vimeo…</span></span>
+        <button class="toggle small" data-key="embeds" aria-label="Toggle embeds"></button>
+      </div>
+    </div>
+
+    <div class="row site-row">
+      <div class="site-info">
+        <span class="domain" id="current-domain">—</span>
+        <span class="status" id="site-status"></span>
+      </div>
+      <button id="allow-toggle" class="btn">Allow</button>
+    </div>
+
+    <div class="allowlist-section">
+      <h2>Allowlist</h2>
+      <ul id="allowlist"></ul>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

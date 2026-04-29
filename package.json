@@ -1,0 +1,16 @@
+{
+  "name": "quiet-web",
+  "version": "1.0.0",
+  "description": "Firefox extension build tooling for Quiet Web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:icons": "node scripts/build-icons.mjs",
+    "package": "node scripts/package.mjs",
+    "release": "npm run build:icons && npm run package"
+  },
+  "devDependencies": {
+    "archiver": "^7.0.1",
+    "sharp": "^0.33.5"
+  }
+}
