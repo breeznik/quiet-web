@@ -2,3 +2,7 @@ node_modules/
 screenshots/
 icons/icon-*.png
 *.zip
+
+# Internal submission notes (kept locally, not in repo)
+AMO_LISTING.md
+SCREENSHOTS.md

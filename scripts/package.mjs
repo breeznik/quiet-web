@@ -33,6 +33,7 @@ for (const f of files) {
 }
 archive.directory(join(root, "icons/"), "icons", (entry) => {
   if (entry.name === "logo.svg") return false;
+  if (entry.name.endsWith(".png")) return false;
   return entry;
 });
 
