@@ -1,6 +1,6 @@
 {
   "name": "quiet-web",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Firefox extension build tooling for Quiet Web",
   "private": true,
   "type": "module",
